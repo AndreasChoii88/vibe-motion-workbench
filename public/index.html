@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Coding Cut · 制作工作台</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="identity">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="brand-name">Coding Cut</span>
+      <span class="topbar-divider" aria-hidden="true"></span>
+      <span class="workspace-label">制作工作台</span>
+    </div>
+    <span id="connection" class="connection"><i aria-hidden="true"></i>本地预览</span>
+  </header>
+  <div class="workspace">
+    <aside class="library" aria-labelledby="library-title">
+      <div class="library-head">
+        <div class="section-line">
+          <h2 id="library-title">素材库</h2>
+          <span id="asset-count" class="muted"></span>
+        </div>
+        <label class="search">
+          <span data-icon="search" aria-hidden="true"></span>
+          <input id="asset-search" type="search" aria-label="搜索素材" placeholder="搜索素材" autocomplete="off">
+        </label>
+        <div id="filters" class="filters" role="group" aria-label="素材类型"></div>
+      </div>
+      <div id="asset-list" class="asset-list"></div>
+    </aside>
+    <main class="project">
+      <div class="project-body">
+        <div class="project-head">
+          <div>
+            <p class="section-kicker"><span data-icon="film" aria-hidden="true"></span>视频预览</p>
+            <h1 id="project-title">读取项目…</h1>
+          </div>
+          <div class="project-meta">
+            <span id="project-kind" class="tag" hidden></span>
+            <span id="project-format" class="muted"></span>
+          </div>
+        </div>
+
+        <div class="player" id="player">
+          <div class="player-stage">
+            <video id="project-video" playsinline preload="metadata" aria-label="当前样片"></video>
+            <div id="player-empty" class="player-empty"><span data-icon="film" aria-hidden="true"></span><span id="player-message">正在读取视频</span></div>
+            <button id="overlay-play" class="overlay-play" type="button" aria-label="播放样片" hidden><span data-icon="play" aria-hidden="true"></span></button>
+          </div>
+          <div class="player-bar">
+            <button id="player-play" class="player-button" type="button" aria-label="播放" disabled><span data-icon="play" aria-hidden="true"></span></button>
+            <span id="player-time" class="player-time">00:00 <span>/</span> 00:00</span>
+            <input id="player-seek" class="player-seek" type="range" aria-label="视频播放位置" min="0" max="1" step="0.01" value="0" disabled>
+            <button id="player-mute" class="player-button" type="button" aria-label="静音" disabled><span data-icon="volume" aria-hidden="true"></span></button>
+            <button id="player-fullscreen" class="player-button fullscreen" type="button" aria-label="全屏" disabled><span data-icon="expand" aria-hidden="true"></span></button>
+          </div>
+        </div>
+
+        <section class="production" aria-labelledby="production-title">
+          <div class="section-line">
+            <h2 id="production-title">制作进度</h2>
+            <span id="progress-summary" class="muted"></span>
+          </div>
+          <div id="progress-chart" class="progress-chart" hidden>
+            <div id="shot-track" class="shot-track"></div>
+            <div id="timeline-ticks" class="timeline-ticks" aria-hidden="true"></div>
+            <div id="progress-caption" class="progress-caption muted"></div>
+          </div>
+          <p id="progress-empty" class="notice" hidden>暂无可核实的制作记录。</p>
+          <div id="shot-list" class="shot-list"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <dialog id="asset-dialog" class="asset-dialog" aria-labelledby="asset-dialog-title">
+    <header class="dialog-head">
+      <div>
+        <p id="asset-dialog-kind" class="section-kicker"></p>
+        <h2 id="asset-dialog-title"></h2>
+      </div>
+      <form method="dialog"><button class="icon-button" type="submit" aria-label="关闭素材预览"><span data-icon="close" aria-hidden="true"></span></button></form>
+    </header>
+    <div id="asset-dialog-preview" class="dialog-preview"></div>
+    <div id="asset-dialog-detail" class="dialog-detail"></div>
+  </dialog>
+</body>
+</html>

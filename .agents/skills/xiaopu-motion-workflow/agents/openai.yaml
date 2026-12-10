@@ -1,0 +1,4 @@
+interface:
+  display_name: "小普动效工作流"
+  short_description: "拆解参考视频、制作可复用动效，整理个人素材库并审核知识动画"
+  default_prompt: "用 $xiaopu-motion-workflow 拆我给你的参考视频，先交关键镜头、可借鉴手法和实现路线。"

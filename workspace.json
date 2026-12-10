@@ -1,0 +1,45 @@
+{
+  "project": {
+    "title": "Remotion 动效演示",
+    "kind": "demo",
+    "version": "模板样片",
+    "preview": "demo",
+    "poster": "preview-cover",
+    "duration": 24,
+    "coverage": [[0, 24]],
+    "resolution": "960 × 540",
+    "fps": 30
+  },
+  "media": {
+    "demo": "media/demo/remotion-demo.mp4",
+    "preview-cover": "media/demo/preview-cover.jpg",
+    "title-frame": "media/demo/title.jpg",
+    "ink-frame": "media/demo/ink.jpg",
+    "layers-frame": "media/demo/layers.jpg",
+    "dive-frame": "media/demo/dive.jpg",
+    "metrics-frame": "media/demo/metrics.jpg",
+    "chapter-frame": "media/demo/chapter.jpg",
+    "tock": "media/demo/tock.wav",
+    "sweep": "media/demo/sweep.wav"
+  },
+  "assets": [
+    {"id":"title","name":"多层大字砸入","kind":"effect","media":"demo","poster":"title-frame","start":0,"end":4,"used":true,"description":"用缩放、模糊和多层文字样式把关键词带入画面。","source":"小普 Remotion 模板"},
+    {"id":"layers","name":"纵深分层","kind":"effect","media":"demo","poster":"layers-frame","start":8,"end":12,"used":true,"description":"让完整画面沿纵深展开，适合讲解一个整体的组成关系。","source":"小普 Remotion 模板"},
+    {"id":"reference","name":"小普 · Vibe Motion","kind":"video","media":"reference","poster":"reference-frame","duration":520.92,"optional":true,"description":"提供拆片与建库参考的原始附件。","source":"用户提供的参考视频"},
+    {"id":"ink","name":"墨迹扫出","kind":"effect","media":"demo","poster":"ink-frame","start":4,"end":8,"used":true,"description":"让文字随遮罩渐次显现。","source":"小普 Remotion 模板"},
+    {"id":"dive","name":"钻进窗口","kind":"effect","media":"demo","poster":"dive-frame","start":12,"end":16,"used":true,"description":"把远处的窗口内容连续推进成下一幅画面。","source":"小普 Remotion 模板"},
+    {"id":"metrics","name":"数字与进度条","kind":"effect","media":"demo","poster":"metrics-frame","start":16,"end":20,"used":true,"description":"数字滚动与条形长度同步变化。","source":"小普 Remotion 模板"},
+    {"id":"chapter","name":"章节转场","kind":"effect","media":"demo","poster":"chapter-frame","start":20,"end":24,"used":true,"description":"用色幕切换和新标题开启章节。","source":"小普 Remotion 模板"},
+    {"id":"layer-still","name":"纵深分层关键帧","kind":"image","media":"layers-frame","description":"取自模板样片的展开状态。","source":"小普 Remotion 模板"},
+    {"id":"tock","name":"轻触落点","kind":"audio","media":"tock","description":"短促的落点音。","source":"模板程序合成音效"},
+    {"id":"sweep","name":"快速掠过","kind":"audio","media":"sweep","description":"适合较短的横向运动。","source":"模板程序合成音效"}
+  ],
+  "shots": [
+    {"id":"title","name":"多层大字砸入","start":0,"end":4,"status":"rendered"},
+    {"id":"ink","name":"墨迹扫出","start":4,"end":8,"status":"rendered"},
+    {"id":"layers","name":"纵深分层","start":8,"end":12,"status":"rendered"},
+    {"id":"dive","name":"钻进窗口","start":12,"end":16,"status":"rendered"},
+    {"id":"metrics","name":"数字与进度条","start":16,"end":20,"status":"rendered"},
+    {"id":"chapter","name":"章节转场","start":20,"end":24,"status":"rendered"}
+  ]
+}
